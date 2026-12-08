@@ -1,0 +1,11 @@
+data/
+results/
+cv/
+*.mat
+*.hea
+*.csv
+*.npz
+*.pth
+*.png
+__pycache__/
+.venv*/

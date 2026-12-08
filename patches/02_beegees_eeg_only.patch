@@ -1,0 +1,12 @@
+--- beegees/team_code.py	2026-10-31 12:42:00.984184071 -0300
++++ beegees_eeg/team_code.py	2026-11-01 15:59:22.121606485 -0300
+@@ -1981,6 +1981,9 @@
+         ttm = ttm / 36
+         last_eeg_hour = last_eeg_hour / 72
+ 
++    # VERSAO SO EEG: variaveis clinicas neutralizadas (constantes)
++    age = 0; female = 0; male = 0; rosc = 0; ohca = 0; shockable_rhythm = 0; ttm = 0
++
+     features = np.array(
+         (
+             age,

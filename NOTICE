@@ -1,0 +1,3 @@
+The files in patches/ modify code from https://github.com/felixkrones/physionet_challenge_2023,
+distributed under the BSD 2-Clause License, Copyright (c) 2022, 2023 PhysioNet.
+The original license applies to the patched code.
