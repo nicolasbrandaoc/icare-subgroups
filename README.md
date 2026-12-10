@@ -43,6 +43,8 @@ All models use the same 5-fold cross-validation stratified by hospital and outco
 | `subgroups.py`, `contrasts.py`, `quick3.py` | Subgroup AUROC, paired differences and interaction tests |
 | `calib_sex.py`, `calib_hosp.py` | Error rates and calibration by sex; calibration and recalibration by hospital |
 | `eeg_only.py`, `finais.py` | EEG-only model results; sensitivity-cohort subgroups and interaction CIs |
+| `lr_comparator.py` | Logistic regression comparator (primary clinical comparator): overall, subgroup, hospital and sex-specific results |
+| `review_checks.py` | Sensitivity analysis without time to ROSC and missing data by sex |
 
 ## License
 Our code: MIT (see `LICENSE`). Patches modify BSD-2-licensed code (see `NOTICE`).
